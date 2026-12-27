@@ -3,7 +3,7 @@
 
 package:
   name: r-survmetrics
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 862e28180b0f767885b0157a3d379b4f8aa44045f205f50a11eeed8502603a34
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
